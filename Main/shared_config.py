@@ -21,7 +21,7 @@ CURATOR_FEED_ID = "91ec00ba-66aa-4650-907a-17f6103c23eb"
 FIRECRAWL_API_KEY="fc-b832cbf8b5944af79dea3ff882009fa7"
 LLAMA_CLOUD_API_KEY="llx-EoAgxMZ2e0BNOEiJVaD2J5V0qkEDgWa0qcRhm6trdqPAVw1X"
 GROQ_API_KEYS = [
-    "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"
+    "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"
 ]
 TAVILY_API_KEYS = [
     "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",
